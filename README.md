@@ -76,4 +76,3 @@ export default defineConfig([
 ])
 
 ```
-# roadmap-sh-quiz-app
